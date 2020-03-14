@@ -1,2 +1,2 @@
-# Welcome to Dino Tech's Home-Assistant-Main wiki!
+# Lovelace Tips & Tricks wiki!
 **_Coming soon!_**
